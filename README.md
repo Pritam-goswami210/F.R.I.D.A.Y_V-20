@@ -13,7 +13,7 @@ The project combines conversational AI, voice interaction, persistent project ma
 
 This repository contains the development version of Friday. It is intended exclusively for developers, testing, experimentation and feature development.
 
-Friday V10 is the official production version.
+Friday V15 is the official production version.
 
 This development build must not be considered a replacement for Friday V10 or distributed as the production release. Features and interfaces in this repository may change during development.»
 
